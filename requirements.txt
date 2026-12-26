@@ -1,0 +1,8 @@
+﻿torch
+torchvision
+mlflow
+optuna
+pillow
+streamlit
+matplotlib
+scikit-learn
